@@ -1,9 +1,9 @@
-# Line-follower robot with PID control
+# Line follower pid
 
-Arduino-compatible control loop and tuning notes for an autonomous line follower.
-The project objective was to reduce positional error and oscillation through
-iterative proportional, integral and derivative tuning.
+This small study is now presented with the other engineering studies in the [consolidated portfolio](https://github.com/noumansameer789/noumansameer789/tree/main/engineering-studies/line-follower-pid).
 
-The firmware separates error measurement, integral clamping and motor output.
-Pin mappings and sensor calibration are intentionally left as hardware-specific
-work; do not drive motors from the placeholder configuration.
+## Scope
+
+Arduino PID teaching skeleton. Sensor readings are placeholders and no motor command is issued. No robot photographs, calibrated gains or physical tuning results are available in this repository.
+
+The existing source remains here for traceability. This is a study, not an additional completed deployed product.
